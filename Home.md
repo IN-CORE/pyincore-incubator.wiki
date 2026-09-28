@@ -1,1 +1,2 @@
-Welcome to the pyincore-incubator wiki!
+* [IN‐CORE Developer Setup](https://github.com/IN-CORE/pyincore-incubator/wiki/IN%E2%80%90CORE-Developer-Setup)
+* [pyincore‐incubator: Release Notes for Maintainers](https://github.com/IN-CORE/pyincore-incubator/wiki/pyincore%E2%80%90incubator:-Release-Notes-for-Maintainers)
